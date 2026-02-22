@@ -1,6 +1,6 @@
 def successEmail() {
     emailext(
-        to: 'shankarbhairappanavar@gmail.com',
+        to: 'praveenrathnakar8@gmail.com',
         subject: "SUCCESS: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
         body: "Build succeeded. Check console: ${env.BUILD_URL}"
     )
